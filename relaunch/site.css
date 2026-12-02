@@ -27,7 +27,10 @@ section>div[style*="padding: 112px"]{padding-top:72px!important;padding-bottom:7
 [style*="max-width: 1200px"]{padding-left:24px!important;padding-right:24px!important}
 section[style*="padding: 72px 48px 120px"]{padding-top:40px!important;padding-bottom:72px!important}
 h1{font-size:36px!important}
-[style*="min-height: 380px"] img{max-width:240px!important}
+[style*="min-height: 380px"] img{max-width:150px!important}
+section[style*="padding: 72px 48px 120px"] [style*="min-height: 380px"]{display:none!important}
+section>div[style*="padding: 112px"]{padding-top:48px!important;padding-bottom:48px!important;gap:24px!important}
+[style*="max-width: 1200px"][style*="display: flex"]{gap:32px!important}
 footer a{display:inline-block;padding:10px 0}
 footer [style*="gap: 10px"]{gap:0!important}
 }
