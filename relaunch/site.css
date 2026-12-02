@@ -1,0 +1,11 @@
+@font-face{font-family:"Seshat";src:url("fonts/Seshat.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Lato";src:url("fonts/Lato-Light.woff") format("woff");font-weight:300;font-display:swap}
+@font-face{font-family:"Lato";src:url("fonts/Lato-Regular.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Lato";src:url("fonts/Lato-Italic.woff") format("woff");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Lato";src:url("fonts/Lato-Bold.woff") format("woff");font-weight:700;font-display:swap}
+html,body{margin:0;background:#eff1ee}
+body>div{min-height:100vh}
+a{color:#1f3d2f;text-decoration:none}
+a:hover{opacity:.85}
+a:focus-visible{outline:2px solid #1f3d2f;outline-offset:3px}
+@media (max-width:600px){header,section>div,section,footer>div,footer>div>div{padding-left:24px!important;padding-right:24px!important}}
