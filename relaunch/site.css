@@ -8,4 +8,26 @@ body>div{min-height:100vh}
 a{color:#1f3d2f;text-decoration:none}
 a:hover{opacity:.85}
 a:focus-visible{outline:2px solid #1f3d2f;outline-offset:3px}
-@media (max-width:600px){header,section>div,section,footer>div,footer>div>div{padding-left:24px!important;padding-right:24px!important}}
+/* Tablet landscape: keep text and graphic side by side */
+@media (min-width:900px) and (max-width:1199px){
+[style*="flex: 1 1 460px"],[style*="flex: 1 1 480px"]{flex-basis:380px!important}
+[style*="min-height: 380px"]{flex-basis:280px!important}
+[style*="max-width: 1200px"][style*="display: flex"]{gap:48px!important}
+}
+/* Stacked layouts (tablet portrait, phone): graphic first in each section, smaller and tighter */
+@media (max-width:899px){
+section>div>[style*="min-height: 380px"]{order:-1}
+[style*="min-height: 380px"]{min-height:0!important;padding:0!important}
+[style*="min-height: 380px"] img{max-width:300px!important}
+[style*="flex: 1 1 460px"],[style*="flex: 1 1 480px"]{max-width:680px}
+section>div[style*="padding: 112px"]{padding-top:72px!important;padding-bottom:72px!important;gap:40px!important}
+}
+/* Phone */
+@media (max-width:600px){
+[style*="max-width: 1200px"]{padding-left:24px!important;padding-right:24px!important}
+section[style*="padding: 72px 48px 120px"]{padding-top:40px!important;padding-bottom:72px!important}
+h1{font-size:36px!important}
+[style*="min-height: 380px"] img{max-width:240px!important}
+footer a{display:inline-block;padding:10px 0}
+footer [style*="gap: 10px"]{gap:0!important}
+}
